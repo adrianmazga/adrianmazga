@@ -1,6 +1,6 @@
 # Hi, I'm Adrian Mazga 
 
-**Software QA Engineer** at eSolutionsGrup, Bucharest, Romania.
+**Software QA Engineer** at eSolutions.tech, Bucharest, Romania.
 
 I test IoT and mobile apps end to end: Android and iOS apps, cloud services and the smart devices they control. Lately I focus on **AI-augmented QA**, where I lead the testing and use AI agents to cover more, faster.
 
