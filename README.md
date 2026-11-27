@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Adrian Mazga 
 
-<!--
-**adrianmazga/adrianmazga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software QA Engineer** at eSolutionsGrup, Bucharest, Romania.
 
-Here are some ideas to get you started:
+I test IoT and mobile apps end to end: Android and iOS apps, cloud services and the smart devices they control. Lately I focus on **AI-augmented QA**, where I lead the testing and use AI agents to cover more, faster.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work on
+- Mobile app testing (Android and iOS), on staging and production
+- IoT device testing: onboarding, firmware updates, schedules, edge cases
+- Bug reporting and tracking with Jira
+- Using AI assistants in day-to-day testing
+
+### Certifications
+- ISTQB Certified Tester Foundation Level (CTFL) 4.0
+- Google: Introduction to Generative AI
+
+### Find me
+- [LinkedIn](https://www.linkedin.com/in/adrianmazga/)
+- [Personal site](https://adrianmazga.github.io)
+
+> Human-led. AI-augmented.
