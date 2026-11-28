@@ -17,6 +17,7 @@ I test IoT and mobile apps end to end: Android and iOS apps, cloud services and 
 ### Find me
 - [LinkedIn](https://www.linkedin.com/in/adrianmazga/)
 - [Personal site](https://adrianmazga.github.io)
+- [YouTube](https://www.youtube.com/@adrianmazga)
 
 ### Beyond QA
 Open to conversations about QA, test automation and AI in testing. Also a passionate aquarist, happy to talk reef tanks or freshwater setups. In apps I hunt bugs. In my tank, I negotiate with snails :)
